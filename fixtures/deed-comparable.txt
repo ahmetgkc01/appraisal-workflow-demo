@@ -1,0 +1,10 @@
+SYNTHETIC DEMO DEED - NOT AN ACTUAL RECORDED INSTRUMENT
+Source ID: DEED-002
+Property address: 840 Sample Industrial Drive, Demo City, FL
+Parcel ID: DEMO-2084
+Property type: Industrial
+Building area sqft: 12,000
+Sale price USD: 1,800,000
+Sale date: 2026-09-15
+Buyer: Example Holdings LLC
+Record date: 2026-09-20

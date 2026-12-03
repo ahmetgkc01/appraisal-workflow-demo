@@ -1,0 +1,10 @@
+SYNTHETIC DEMO BROCHURE - NOT AN ACTUAL PROPERTY LISTING
+Source ID: BROCHURE-001
+Property address: 1200 Example Commerce Way, Demo City, FL
+Parcel ID: DEMO-1042
+Property type: Warehouse
+Building area sqft: 19,000
+Land area acres: 1.25
+Year built: 2008
+Record date: 2026-11-20
+The area and year in this illustrative brochure conflict with the county fixture.
